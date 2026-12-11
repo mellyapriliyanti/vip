@@ -30,7 +30,7 @@ mv bot/* /usr/bin
 chmod +x /usr/bin/*
 rm -rf bot.zip
 clear
-wget https://raw.githubusercontent.com/FaturRoh2112/newbie/main/bot/kyt.zip
+wget https://raw.githubusercontent.com/mellyapriliyanti/vip/main/bot/kyt.zip
 unzip kyt.zip
 pip3 install -r kyt/requirements.txt
 }
