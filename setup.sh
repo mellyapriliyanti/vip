@@ -4,6 +4,8 @@ sysctl -w net.ipv6.conf.default.disable_ipv6=1 >/dev/null 2>&1
 USERGIT="mellyapriliyanti"
 EMAILGIT="mellyapriliyanti@gmail.com"
 GH="ISI_TOKEN_SAAT_INSTALL"
+IZIN="https://raw.githubusercontent.com/mellyapriliyanti/izin/main/ip"
+REPIZIN="https://github.com/mellyapriliyanti/izin.git"
 function CEKIP () {
 MYIP=$(curl -sS ipv4.icanhazip.com)
 IPVPS=$(curl -sS $IZIN | grep $MYIP | awk '{print $4}')
